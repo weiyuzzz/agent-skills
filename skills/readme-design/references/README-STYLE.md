@@ -36,10 +36,10 @@ The order should change when a project type needs a different first action (for 
 ## Editorial preferences
 
 - Prefer a short explanation over a long process diagram.
-- A workflow usually fits in one line, for example: \`Select → Shortcut → Capture → Save\`.
+- A workflow usually fits in one line, for example: `Select → Shortcut → Capture → Save`.
 - Do not include a tall Mermaid flowchart merely to restate a simple sequence.
 - Do not repeat the same feature in the introduction, feature list, workflow, and usage section.
-- Keep the main README focused; put implementation details in \`docs/\`.
+- Keep the main README focused; put implementation details in `docs/`.
 - Avoid large badge collections, oversized tables, unnecessary TOCs, and generic AI-sounding prose.
 - Do not delete useful information just to reach an arbitrary character count. Move it to a relevant document and link it.
 
