@@ -28,7 +28,7 @@ install_skills() {
 install_skills "$HOME/.agents/skills"
 install_skills "$HOME/.claude/skills"
 
-if [[ "\${1:-}" != "" ]]; then
+if (( $# > 0 )); then
   project_path="$1"
   if [[ ! -d "$project_path" ]]; then
     printf 'Project directory does not exist: %s\n' "$project_path" >&2
