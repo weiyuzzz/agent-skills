@@ -25,7 +25,7 @@ Inspect only the sources needed to understand the project:
 
 1. Current README and localized variants.
 2. Repository structure and relevant entry points.
-3. Package/build manifests and scripts (for example, \`package.json\`, \`pyproject.toml\`, \`Cargo.toml\`, \`go.mod\`).
+3. Package/build manifests and scripts (for example, `package.json`, `pyproject.toml`, `Cargo.toml`, `go.mod`).
 4. Existing docs, configuration examples, CI workflows, release assets, and license.
 5. Existing screenshots, GIFs, diagrams, and other product assets.
 
