@@ -10,6 +10,15 @@ This repository is the canonical home for skills that should be shared across pr
 | --- | --- |
 | [readme-design](skills/readme-design/SKILL.md) | Create concise, product-first GitHub READMEs with authentic visuals and verified setup instructions. |
 
+| [ui-ux-pro-max](skills/ui-ux-pro-max/SKILL.md) | Research UI patterns, palettes, typography, and design systems. [Source](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/a3cceff753ff78e86908584bf1c36e4fbfb4365b/.claude/skills/ui-ux-pro-max/SKILL.md) |
+| [design-taste-frontend](skills/design-taste-frontend/SKILL.md) | Plan layouts and visual direction for public websites. [Source](https://github.com/Leonxlnx/taste-skill/blob/952435f63acece7d2fcb4b4d3c1786c1c43603e0/skills/taste-skill/SKILL.md) |
+| [impeccable](skills/impeccable/SKILL.md) | Review and refine interface design and accessibility. [Source](https://github.com/pbakaus/impeccable/blob/f388303f505110443da84e3c7c0fb5901d578937/.agents/skills/impeccable/SKILL.md) |
+| [frontend-design](skills/frontend-design/SKILL.md) | Build distinctive frontend interfaces. [Source](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/frontend-design/SKILL.md) |
+| [emil-design-eng](skills/emil-design-eng/SKILL.md) | Tune interactions, motion, and visual details. [Source](https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/emil-design-eng/SKILL.md) |
+| [apple-design](skills/apple-design/SKILL.md) | Apply Apple design conventions. [Source](https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/apple-design/SKILL.md) |
+| [web-design-guidelines](skills/web-design-guidelines/SKILL.md) | Check interfaces against Web Interface Guidelines. [Source](https://github.com/vercel-labs/agent-skills/blob/5a37a6329fbad3666c3207392a6a7c0110e92efb/skills/web-design-guidelines/SKILL.md) |
+| [playwright-interactive](skills/playwright-interactive/SKILL.md) | Test browser interactions and inspect screenshots using a persistent REPL. [Source](https://github.com/openai/skills) |
+
 Each skill lives in its own directory under `skills/` and contains a `SKILL.md`. Supporting references and assets live beside it.
 
 ## Install skills
