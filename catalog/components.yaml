@@ -1,0 +1,118 @@
+# Machine-readable catalog for skills/frontend-components.
+# Human-readable detail: skills/frontend-components/references/catalog.md
+# type: npm = installable package; copy-paste = copy components into the project;
+#       css = copy CSS/markup; mcp = also exposes an MCP server for agents.
+components:
+  - name: sonner
+    category: functional
+    need: toast / message popup
+    type: npm
+    package: sonner
+    repo: https://github.com/emilkowalski/sonner
+  - name: cmdk
+    category: functional
+    need: command palette
+    type: npm
+    package: cmdk
+    repo: https://github.com/pacocoursey/cmdk
+  - name: input-otp
+    category: functional
+    need: verification code input
+    type: npm
+    package: input-otp
+    repo: https://github.com/guilhermerodz/input-otp
+  - name: number-flow
+    category: functional
+    need: animated number change
+    type: npm
+    package: "@number-flow/react"
+    repo: https://github.com/barvian/number-flow
+  - name: embla-carousel
+    category: functional
+    need: carousel
+    type: npm
+    package: embla-carousel-react
+    repo: https://github.com/davidjerleke/embla-carousel
+  - name: dnd-kit
+    category: functional
+    need: drag and drop / sortable
+    type: npm
+    packages: ["@dnd-kit/core", "@dnd-kit/sortable", "@dnd-kit/utilities"]
+    repo: https://github.com/clauderic/dnd-kit
+  - name: react-day-picker
+    category: functional
+    need: calendar / date picker
+    type: npm
+    package: react-day-picker
+    repo: https://github.com/gpbl/react-day-picker
+  - name: react-dropzone
+    category: functional
+    need: file upload dropzone
+    type: npm
+    package: react-dropzone
+    repo: https://github.com/react-dropzone/react-dropzone
+  - name: tanstack-table
+    category: functional
+    need: data table
+    type: npm
+    package: "@tanstack/react-table"
+    repo: https://github.com/TanStack/table
+  - name: floating-ui
+    category: functional
+    need: tooltip / popover positioning
+    type: npm
+    package: "@floating-ui/react"
+    repo: https://github.com/floating-ui/floating-ui
+  - name: interior
+    category: motion
+    need: click micro-interactions
+    type: mcp
+    repo: https://github.com/ddoemonn/interior
+  - name: react-rewards
+    category: motion
+    need: celebration burst
+    type: npm
+    package: react-rewards
+    repo: https://github.com/thedevelobear/react-rewards
+  - name: spinkit
+    category: motion
+    need: loading animation
+    type: css
+    repo: https://github.com/tobiasahlin/SpinKit
+  - name: lucide-animated
+    category: motion
+    need: animated icons
+    type: copy-paste
+    repo: https://github.com/pqoqubbw/icons
+  - name: meteocons
+    category: motion
+    need: animated weather icons
+    type: copy-paste
+    repo: https://github.com/basmilius/meteocons
+  - name: micron
+    category: motion
+    need: css micro-interactions
+    type: css
+    repo: https://github.com/webkul/micron
+  - name: magic-ui
+    category: motion
+    need: premium effect components
+    type: copy-paste
+    repo: https://github.com/magicuidesign/magicui
+  - name: smoothui
+    category: motion
+    need: animated component set
+    type: copy-paste
+    repo: https://github.com/educlopez/smoothui
+  - name: tailwindcss-motion
+    category: motion
+    need: tailwind motion utilities
+    type: npm
+    package: tailwindcss-motion
+    repo: https://github.com/romboHQ/tailwindcss-motion
+
+recipes:
+  admin: [sonner, cmdk, tanstack-table, dnd-kit, react-dropzone, react-day-picker, floating-ui, number-flow]
+  landing: [number-flow, embla-carousel, sonner, magic-ui, smoothui, lucide-animated]
+  app: [sonner, input-otp, number-flow, react-rewards, embla-carousel, floating-ui, interior, micron, spinkit]
+  learning: [sonner, number-flow, react-rewards, embla-carousel, floating-ui, lucide-animated, spinkit]

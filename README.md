@@ -18,6 +18,7 @@ This repository is the canonical home for skills that should be shared across pr
 | [apple-design](skills/apple-design/SKILL.md) | Apply Apple design conventions. [Source](https://github.com/emilkowalski/skills/blob/f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/apple-design/SKILL.md) |
 | [web-design-guidelines](skills/web-design-guidelines/SKILL.md) | Check interfaces against Web Interface Guidelines. [Source](https://github.com/vercel-labs/agent-skills/blob/5a37a6329fbad3666c3207392a6a7c0110e92efb/skills/web-design-guidelines/SKILL.md) |
 | [playwright-interactive](skills/playwright-interactive/SKILL.md) | Test browser interactions and inspect screenshots using a persistent REPL. [Source](https://github.com/openai/skills) |
+| [frontend-components](skills/frontend-components/SKILL.md) | Pick proven component/motion libraries (sonner, cmdk, dnd-kit, TanStack Table, number-flow…) instead of hand-building UI primitives. Catalog in [catalog/components.yaml](catalog/components.yaml), bundles via `scripts/add-components.*`. |
 
 Each skill lives in its own directory under `skills/` and contains a `SKILL.md`. Supporting references and assets live beside it.
 
